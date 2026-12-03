@@ -6,7 +6,7 @@ ___
 ___
 
 ## <a href="https://github.com/SUPER-PAU/GraphBot">GraphBot</a>
-<img src="/assets/GraphBot.gif" width="580" height="326">
+<img src="assets/GraphBot.gif" width="580" height="260">
 
 AI-сервис для автоматического подбора и построения графиков по загруженным Excel-файлам. Анализирует структуру данных с помощью LLM и рекомендует оптимальные типы визуализаций.
 Backend	**FastAPI, Uvicorn**
@@ -17,15 +17,15 @@ ___
 ## <a href="https://github.com/SUPER-PAU/IDEA_store">IDEA STORE</a>
 Веб-сайт, созданный на основе **Flask**, для мебельного магазина, который выглядит как IKEA.
 ___
-##  Splendid Edition 4
-<img src="/assets/SE4.gif" width="580" height="326">
+## <a href="https://github.com/SUPER-PAU/Splendid-Edition-4">Splendid Edition 4</a>
+<img src="assets/GifsStory.gif" width="580" height="260">
 
-3D Rouglike Co-op Shooter на **Unity** с использованием **C#**
+3D кооперативый роуглайт шутер на **Unity** с использованием **C#**. 
 
-*в разработке*
+**Платформы**: Windows
 ___
 ## <a href="https://github.com/SUPER-PAU/Splendid_Edition_2.py">Splendid Edition 2</a>
-<img src="/assets/SE2.gif" width="580" height="326">
+<img src="assets/SE2.gif" width="580" height="260">
 
 2D файтинг на **pygame**, содержит более 20 персонажей, режим онлайна и историю.
 
@@ -33,7 +33,7 @@ ___
 ___
 
 ## Splendid Edition 3
-<img src="/assets/SE3.gif" width="580" height="326">
+<img src="assets/SE3.gif" width="580" height="260">
 
 3D Top-down Action Roguelite игра на **Unity** с использованием **C#**
 
